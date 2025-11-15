@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+    <title>Frontend Mentor | E-commerce product page</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <img src="/images/logo.svg" alt="Company logo" class="co-logo" />
+      <div class="nav-wrap" id="navigation">
+        <nav class="nav__primary" id="">
+          <a href="#" class="nav-link">Collections</a>
+          <a href="#" class="nav-link">Men</a>
+          <a href="#" class="nav-link">Women</a>
+          <a href="#" class="nav-link">About</a>
+          <a href="#" class="nav-link">Contact</a>
+        </nav>
+      </div>
+      <button class="menu-btn" id="menuButton">
+        <img src="./images/icon-menu.svg" alt="" />
+      </button>
+      <nav class="nav__secondary">
+        <img src="./images/icon-cart.svg" alt="View Cart" class="cart-btn" />
+        <img
+          src="./images/image-avatar.png"
+          alt="View Profile"
+          class="avatar"
+        />
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="slideshow">
+        <div class="large-img">
+          <img
+            src="./images/image-product-1.jpg"
+            alt="Product Image"
+            id="displayedImage"
+          />
+          <button id="previousButton" class="arrow-button" value="previous">
+            <img src="./images/icon-previous.svg" alt="Previous image button" />
+          </button>
+          <button id="nextButton" class="arrow-button" value="next">
+            <img src="./images/icon-next.svg" alt="next image button" />
+          </button>
+        </div>
+
+        <div class="thumbnail-container">
+          <img
+            class="thumbnail"
+            src="./images/image-product-1-thumbnail.jpg"
+            alt="Thumbnail Product"
+          />
+          <img
+            class="thumbnail"
+            src="./images/image-product-2-thumbnail.jpg"
+            alt="Thumbnail Product"
+          />
+          <img
+            class="thumbnail"
+            src="./images/image-product-3-thumbnail.jpg"
+            alt="Thumbnail Product"
+          />
+          <img
+            class="thumbnail"
+            src="./images/image-product-4-thumbnail.jpg"
+            alt="Thumbnail Product"
+          />
+        </div>
+      </section>
+      <div class="modal">
+        <section class="slideshow">
+          <button class="close-lightbox" id="closeLightbox">
+            <img src="./images/icon-close.svg" alt="" />
+          </button>
+          <div class="large-img">
+            <img
+              src="./images/image-product-1.jpg"
+              alt="Product Image"
+              id="displayedImageModal"
+            />
+            <button id="previousButton" class="arrow-button" value="previous">
+              <img
+                src="./images/icon-previous.svg"
+                alt="Previous image button"
+              />
+            </button>
+            <button id="nextButton" class="arrow-button" value="next">
+              <img src="./images/icon-next.svg" alt="next image button" />
+            </button>
+          </div>
+
+          <div class="thumbnail-container">
+            <img
+              class="thumbnail-lightbox"
+              src="./images/image-product-1-thumbnail.jpg"
+              alt="Thumbnail Product"
+            />
+            <img
+              class="thumbnail-lightbox"
+              src="./images/image-product-2-thumbnail.jpg"
+              alt="Thumbnail Product"
+            />
+            <img
+              class="thumbnail-lightbox"
+              src="./images/image-product-3-thumbnail.jpg"
+              alt="Thumbnail Product"
+            />
+            <img
+              class="thumbnail-lightbox"
+              src="./images/image-product-4-thumbnail.jpg"
+              alt="Thumbnail Product"
+            />
+          </div>
+        </section>
+      </div>
+      <section class="product-info">
+        <!-- wrapping div only for layout delete after -->
+        <p class="title">sneaker company</p>
+        <h1>Fall Limited Edition Sneakers</h1>
+        <p class="text">
+          These low-profile sneakers are your perfect casual wear companion.
+          Featuring a durable rubber outer sole, they’ll withstand everything
+          the weather can offer.
+        </p>
+
+        <div class="pricing">
+          <p class="sale-price">$125.00 <span class="discount">50%</span></p>
+          <div class="regular-price">$250.00</div>
+        </div>
+
+        <div class="cart">
+          <div class="count-btn" id="countButtons">
+            <button id="minus">
+              <img src="./images/icon-minus.svg" alt="Minus Button" />
+            </button>
+            <span id="updatedCount">0</span>
+            <button id="add">
+              <img src="./images/icon-plus.svg" alt="Plus Button" />
+            </button>
+          </div>
+
+          <button class="cart-button" id="addToCart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Add to cart
+          </button>
+        </div>
+      </section>
+    </main>
+    <!-- <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Your Name Here</a>.
+    </div> -->
+    <script src="./pseudo.js"></script>
+    <script
+      src="https://kit.fontawesome.com/6d1fa075ba.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
